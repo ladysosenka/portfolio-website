@@ -11,7 +11,7 @@ My personal portfolio: a one-page website that presents my experience as an **Op
 - Shows my profile, key results, skills, tools, experience and education on one page.
 - Switches between **Polish and English** with one click. A link ending in `?lang=en` opens the English version directly.
 - Highlights the section you are reading in the top menu.
-- Lists 100 tools in 12 groups: the key tools of each group are shown, the rest open with a "+N more" button (printing shows them all).
+- Lists 100 tools in 9 groups: the key tools of each group are shown, the rest open with a "+N more" button (printing shows them all).
 - Works on laptops and phones, and prints cleanly.
 - Shows a tidy preview (title and description) when the link is shared on LinkedIn.
 
