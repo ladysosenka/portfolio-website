@@ -26,6 +26,8 @@
   <meta charset="utf-8">
   <!-- Makes the page fit phone screens instead of showing a tiny desktop page -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Tells the CSS that JavaScript works, so the "+N more" buttons can hide the extra tools -->
+  <script>document.documentElement.classList.add("js");</script>
   <title>Monika Sosnowska · Operations &amp; Project Coordinator</title>
   <!-- The description is what search engines show under the link; it carries the main keywords -->
   <meta name="description" content="Monika Sosnowska, Operations &amp; Project Coordinator in Kraków. 6+ years in operations: process improvement, implementation, SOPs, documentation, Excel and data reporting, onboarding and stakeholder management. Available within 2 weeks for hybrid or remote roles.">
@@ -316,6 +318,16 @@
     .tools-row dt { font-size: var(--text-sm); font-weight: 600; }
     .tools-row dd { margin: 0; }
     @media (max-width: 640px) { .tools-row { grid-template-columns: 1fr; gap: 8px; } }
+    /* "+N more": the less important tools of a row stay hidden until the button is clicked.
+       The "js" class is added in <head>, so without JavaScript every tool simply stays visible. */
+    .more-toggle { display: none; }
+    .js .more-toggle { display: list-item; background: none; padding: 0; }
+    .js .tools-row:not(.open) .chips .more { display: none; }
+    .more-toggle button {
+      font: inherit; font-size: var(--text-xs); color: var(--cinnamon); cursor: pointer;
+      background: none; border: 1px dashed var(--cinnamon); border-radius: 999px; padding: 2px 11px;
+    }
+    .more-toggle button:hover { background: var(--oat); }
 
     /* Courses and current learning: two plain columns */
     .two-lists { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
@@ -354,6 +366,8 @@
       .avatar { width: 110px; height: 110px; }
       main { gap: 40px; }
       .closing { margin-top: 40px; }
+      .chips .more { display: list-item !important; }
+      .more-toggle { display: none !important; }
     }
   </style>
 </head>
@@ -572,55 +586,57 @@
 
       <p class="subhead"><span lang="pl">Narzędzia i programy</span><span lang="en">Tools and software</span></p>
       <!-- <dl> is a "description list": pairs of a term (dt) and its description (dd).
-           Tool list confirmed by Monika on 2026-11-16, updated 2026-11-27 (100 tools max). Each tool appears once. -->
+           Tool list confirmed by Monika on 2026-11-16, updated 2026-11-27 (100 tools max).
+           Each row: most important tools first; tools with class="more" stay hidden until "+N more" is clicked
+           (split confirmed by Monika on 2026-11-27). Printing shows every tool. Each tool appears once. -->
       <dl class="tools">
         <div class="tools-row">
           <dt><span lang="pl">Microsoft 365 i Google Workspace</span><span lang="en">Microsoft 365 and Google Workspace</span></dt>
-          <dd><ul class="chips"><li><span lang="pl">Excel (zaawansowany, makra)</span><span lang="en">Excel (advanced, macros)</span></li><li>SharePoint</li><li><span lang="pl">PowerPoint (zaawansowany)</span><span lang="en">PowerPoint (advanced)</span></li><li>Word</li><li>Outlook</li><li>Google Workspace</li><li><span lang="pl">Google Sheets (zaawansowany)</span><span lang="en">Google Sheets (advanced)</span></li><li>Google Sites</li></ul></dd>
+          <dd><ul class="chips"><li><span lang="pl">Excel (zaawansowany, makra)</span><span lang="en">Excel (advanced, macros)</span></li><li><span lang="pl">Google Sheets (zaawansowany)</span><span lang="en">Google Sheets (advanced)</span></li><li><span lang="pl">PowerPoint (zaawansowany)</span><span lang="en">PowerPoint (advanced)</span></li><li>SharePoint</li><li class="more">Word</li><li class="more">Outlook</li><li class="more">Google Workspace</li><li class="more">Google Sites</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+4 więcej</span><span lang="en">+4 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Dane i raporty</span><span lang="en">Data and reporting</span></dt>
-          <dd><ul class="chips"><li>Power BI</li><li>Power Query</li><li>SQL</li><li>Power Pivot</li><li>Microsoft Access</li><li>Looker Studio</li><li>Tableau</li></ul></dd>
+          <dd><ul class="chips"><li>Power BI</li><li>Power Query</li><li>SQL</li><li>Tableau</li><li>Kaggle</li><li class="more">Looker Studio</li><li class="more">Power Pivot</li><li class="more">Microsoft Access</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+3 więcej</span><span lang="en">+3 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Zarządzanie projektami</span><span lang="en">Project management</span></dt>
-          <dd><ul class="chips"><li>Jira</li><li>Confluence</li><li>Microsoft Project</li><li>Microsoft Planner</li><li>Asana</li><li>Monday.com</li><li>ClickUp</li><li>Trello</li><li>Notion</li></ul></dd>
+          <dd><ul class="chips"><li>Jira</li><li>Confluence</li><li>Monday.com</li><li>Notion</li><li class="more">Microsoft Project</li><li class="more">Microsoft Planner</li><li class="more">Asana</li><li class="more">ClickUp</li><li class="more">Trello</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+5 więcej</span><span lang="en">+5 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">CRM, ERP, HR i fakturowanie</span><span lang="en">CRM, ERP, HR and invoicing</span></dt>
-          <dd><ul class="chips"><li>SAP S/4HANA</li><li>Salesforce</li><li>HubSpot CRM</li><li>Workday</li><li>Workable</li><li>enova365</li><li>Comarch ERP Optima</li><li>Symfonia ERP</li><li>Subiekt GT</li><li>Gestor GT</li><li>inFakt</li><li>Fakturownia</li></ul></dd>
+          <dd><ul class="chips"><li>SAP S/4HANA</li><li>Salesforce</li><li>Workday</li><li>enova365</li><li>Comarch ERP Optima</li><li class="more">HubSpot CRM</li><li class="more">Workable</li><li class="more">Symfonia ERP</li><li class="more">Subiekt GT</li><li class="more">Gestor GT</li><li class="more">inFakt</li><li class="more">Fakturownia</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+7 więcej</span><span lang="en">+7 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Automatyzacja i AI</span><span lang="en">Automation and AI</span></dt>
-          <dd><ul class="chips"><li>Power Automate</li><li>Power Apps</li><li>Microsoft 365 Copilot</li><li>Microsoft Copilot Studio</li><li>Make</li><li>Zapier</li><li>ChatGPT</li><li>Claude</li><li>Google Gemini</li><li>NotebookLM</li></ul></dd>
+          <dd><ul class="chips"><li>Power Automate</li><li>Claude</li><li>ChatGPT</li><li>Microsoft 365 Copilot</li><li>Hugging Face</li><li>Make</li><li>Zapier</li><li class="more">Power Apps</li><li class="more">Microsoft Copilot Studio</li><li class="more">Google Gemini</li><li class="more">NotebookLM</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+4 więcej</span><span lang="en">+4 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Buduję własne narzędzia</span><span lang="en">What I build with</span></dt>
-          <dd><ul class="chips"><li><span lang="pl">Python (podstawy: pandas, Streamlit)</span><span lang="en">Python (basics: pandas, Streamlit)</span></li><li>HTML</li><li>CSS</li><li>JavaScript</li><li><span lang="pl">Git i GitHub (w tym GitHub Pages)</span><span lang="en">Git and GitHub (incl. GitHub Pages)</span></li><li>VS Code</li><li><span lang="pl">Claude Code (programowanie z AI)</span><span lang="en">Claude Code (AI-assisted development)</span></li><li>Kaggle</li><li>Netlify</li><li>Hugging Face</li></ul></dd>
+          <dd><ul class="chips"><li><span lang="pl">Python (podstawy: pandas, Streamlit)</span><span lang="en">Python (basics: pandas, Streamlit)</span></li><li>HTML</li><li>CSS</li><li>JavaScript</li><li><span lang="pl">Git i GitHub (w tym GitHub Pages)</span><span lang="en">Git and GitHub (incl. GitHub Pages)</span></li><li>VS Code</li><li><span lang="pl">Claude Code (programowanie z AI)</span><span lang="en">Claude Code (AI-assisted development)</span></li><li>Netlify</li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Warsztaty i mapowanie procesów</span><span lang="en">Workshops and process mapping</span></dt>
-          <dd><ul class="chips"><li>Microsoft Visio</li><li>Lucidchart</li><li>draw.io</li><li>Miro</li><li>Microsoft Forms</li><li>Google Forms</li><li>Mentimeter</li></ul></dd>
+          <dd><ul class="chips"><li>Miro</li><li>Microsoft Visio</li><li>Lucidchart</li><li>Microsoft Forms</li><li class="more">draw.io</li><li class="more">Google Forms</li><li class="more">Mentimeter</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+3 więcej</span><span lang="en">+3 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Dokumenty i digitalizacja</span><span lang="en">Documents and digitalisation</span></dt>
-          <dd><ul class="chips"><li>Adobe Acrobat Pro</li><li>Adobe Acrobat Sign</li><li>DocuSign</li><li>DocuWare</li><li>e-Doręczenia</li></ul></dd>
+          <dd><ul class="chips"><li>Adobe Acrobat Pro</li><li>DocuSign</li><li>DocuWare</li><li class="more">Adobe Acrobat Sign</li><li class="more">e-Doręczenia</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+2 więcej</span><span lang="en">+2 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Komunikacja i obsługa zgłoszeń</span><span lang="en">Communication and service desk</span></dt>
-          <dd><ul class="chips"><li>Microsoft Teams</li><li>Google Meet</li><li>Slack</li><li>Zoom</li><li>Loom</li><li>ServiceNow</li><li>Zendesk</li><li>Freshdesk</li></ul></dd>
+          <dd><ul class="chips"><li>Microsoft Teams</li><li>Slack</li><li>ServiceNow</li><li>Freshdesk</li><li class="more">Google Meet</li><li class="more">Zoom</li><li class="more">Loom</li><li class="more">Zendesk</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+4 więcej</span><span lang="en">+4 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Grafika i prezentacje</span><span lang="en">Design and presentations</span></dt>
-          <dd><ul class="chips"><li><span lang="pl">Canva (zaawansowany)</span><span lang="en">Canva (advanced)</span></li><li>Figma</li><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Adobe InDesign</li><li>Prezi</li><li>Infogram</li></ul></dd>
+          <dd><ul class="chips"><li><span lang="pl">Canva (zaawansowany)</span><span lang="en">Canva (advanced)</span></li><li>Figma</li><li>Adobe Photoshop</li><li class="more">Adobe Illustrator</li><li class="more">Adobe InDesign</li><li class="more">Prezi</li><li class="more">Infogram</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+4 więcej</span><span lang="en">+4 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Strony, marketing i e&#8209;learning</span><span lang="en">Websites, marketing and e&#8209;learning</span></dt>
-          <dd><ul class="chips"><li>WordPress</li><li>Webflow</li><li>Meta Business Suite</li><li>Google Analytics 4</li><li>Google Ads</li><li>Google Search Console</li><li>Brand24</li><li>Senuto</li><li>Moodle</li><li>Google Classroom</li></ul></dd>
+          <dd><ul class="chips"><li>WordPress</li><li>Google Analytics 4</li><li>Webflow</li><li>Moodle</li><li>Google Ads</li><li class="more">Meta Business Suite</li><li class="more">Google Search Console</li><li class="more">Brand24</li><li class="more">Senuto</li><li class="more">Google Classroom</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+5 więcej</span><span lang="en">+5 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Rezerwacje i sprzedaż</span><span lang="en">Bookings and sales</span></dt>
-          <dd><ul class="chips"><li>Booking.com for Business</li><li>Expedia</li><li>Hotelgram</li><li>Versum</li><li>Booksy</li><li>Allegro</li><li>Vinted</li></ul></dd>
+          <dd><ul class="chips"><li>Booking.com for Business</li><li>Booksy</li><li class="more">Expedia</li><li class="more">Hotelgram</li><li class="more">Versum</li><li class="more">Vinted</li><li class="more">Allegro</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+5 więcej</span><span lang="en">+5 more</span></button></li></ul></dd>
         </div>
       </dl>
     </section>
@@ -954,6 +970,24 @@
     try { startLang = localStorage.getItem("lang"); } catch (e) {}
   }
   setLanguage(startLang === "en" ? "en" : "pl");
+
+  // ==========================================================
+  // "+N MORE" IN THE TOOLS LIST
+  // Clicking the button opens its row (shows the hidden tools);
+  // clicking again closes it. The button text changes to match.
+  // ==========================================================
+  document.querySelectorAll(".more-toggle button").forEach(function (button) {
+    const row = button.closest(".tools-row");
+    const n = row.querySelectorAll(".chips .more").length;
+    const pl = button.querySelector('[lang="pl"]');
+    const en = button.querySelector('[lang="en"]');
+    button.addEventListener("click", function () {
+      const isOpen = row.classList.toggle("open");
+      button.setAttribute("aria-expanded", String(isOpen));
+      pl.textContent = isOpen ? "mniej" : "+" + n + " więcej";
+      en.textContent = isOpen ? "less" : "+" + n + " more";
+    });
+  });
 
   // ==========================================================
   // MENU HIGHLIGHT
