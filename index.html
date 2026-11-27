@@ -314,7 +314,7 @@
 
     /* Tools: one row per group, label on the left */
     .tools { display: flex; flex-direction: column; margin: 0; }
-    .tools-row { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 24px; padding: 14px 0; border-top: 1px solid var(--line); align-items: baseline; }
+    .tools-row { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 24px; padding: 14px 0; border-top: 1px solid var(--line); align-items: baseline; }
     .tools-row dt { font-size: var(--text-sm); font-weight: 600; }
     .tools-row dd { margin: 0; }
     @media (max-width: 640px) { .tools-row { grid-template-columns: 1fr; gap: 8px; } }
@@ -586,12 +586,12 @@
 
       <p class="subhead"><span lang="pl">Narzędzia i programy</span><span lang="en">Tools and software</span></p>
       <!-- <dl> is a "description list": pairs of a term (dt) and its description (dd).
-           Tool list confirmed by Monika on 2026-11-16, updated 2026-11-27 (100 tools max; SAP S/4HANA, Word, Outlook, Zoom, Google Meet and Vinted removed at her request).
+           Tool list confirmed by Monika on 2026-11-16, updated 2026-11-27 (100 tools max; SAP S/4HANA, Word, Outlook, Zoom, Google Meet, Vinted, both Adobe Acrobats, Hotelgram, Versum and Expedia removed at her request).
            Each row: most important tools first; tools with class="more" stay hidden until "+N more" is clicked
            (split confirmed by Monika on 2026-11-27). Printing shows every tool. Each tool appears once. -->
       <dl class="tools">
         <div class="tools-row">
-          <dt><span lang="pl">Microsoft 365 i Google Workspace</span><span lang="en">Microsoft 365 and Google Workspace</span></dt>
+          <dt><span lang="pl">Microsoft 365 i Google</span><span lang="en">Microsoft 365 and Google</span></dt>
           <dd><ul class="chips"><li><span lang="pl">Excel (zaawansowany, makra)</span><span lang="en">Excel (advanced, macros)</span></li><li><span lang="pl">Google Sheets (zaawansowany)</span><span lang="en">Google Sheets (advanced)</span></li><li><span lang="pl">PowerPoint (zaawansowany)</span><span lang="en">PowerPoint (advanced)</span></li><li>SharePoint</li><li class="more">Google Workspace</li><li class="more">Google Sites</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+2 więcej</span><span lang="en">+2 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
@@ -603,32 +603,28 @@
           <dd><ul class="chips"><li>Jira</li><li>Confluence</li><li>Monday.com</li><li>Notion</li><li class="more">MS Project</li><li class="more">MS Planner</li><li class="more">Asana</li><li class="more">ClickUp</li><li class="more">Trello</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+5 więcej</span><span lang="en">+5 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
-          <dt><span lang="pl">CRM, ERP, HR i fakturowanie</span><span lang="en">CRM, ERP, HR and invoicing</span></dt>
+          <dt><span lang="pl">CRM, ERP i HR</span><span lang="en">CRM, ERP and HR</span></dt>
           <dd><ul class="chips"><li>Salesforce</li><li>enova365</li><li>Comarch ERP Optima</li><li class="more">HubSpot CRM</li><li class="more">Workday</li><li class="more">Workable</li><li class="more">Symfonia ERP</li><li class="more">Subiekt GT</li><li class="more">Gestor GT</li><li class="more">inFakt</li><li class="more">Fakturownia</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+8 więcej</span><span lang="en">+8 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Automatyzacja i AI</span><span lang="en">Automation and AI</span></dt>
-          <dd><ul class="chips"><li>Power Automate</li><li>Claude</li><li>MS 365 Copilot</li><li>Hugging Face</li><li>Make</li><li>Zapier</li><li class="more">ChatGPT</li><li class="more">Power Apps</li><li class="more">MS Copilot Studio</li><li class="more">Google Gemini</li><li class="more">NotebookLM</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+5 więcej</span><span lang="en">+5 more</span></button></li></ul></dd>
+          <dd><ul class="chips"><li>Power Automate</li><li>Claude</li><li>MS 365 Copilot</li><li>Make</li><li>Zapier</li><li class="more">Hugging Face</li><li class="more">ChatGPT</li><li class="more">Power Apps</li><li class="more">MS Copilot Studio</li><li class="more">Google Gemini</li><li class="more">NotebookLM</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+6 więcej</span><span lang="en">+6 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
           <dt><span lang="pl">Buduję własne narzędzia</span><span lang="en">What I build with</span></dt>
-          <dd><ul class="chips"><li><span lang="pl">Python (podstawy: pandas, Streamlit)</span><span lang="en">Python (basics: pandas, Streamlit)</span></li><li>JavaScript</li><li><span lang="pl">Git i GitHub (w tym GitHub Pages)</span><span lang="en">Git and GitHub (incl. GitHub Pages)</span></li><li><span lang="pl">Claude Code (programowanie z AI)</span><span lang="en">Claude Code (AI-assisted development)</span></li><li>Netlify</li><li class="more">HTML</li><li class="more">CSS</li><li class="more">VS Code</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+3 więcej</span><span lang="en">+3 more</span></button></li></ul></dd>
+          <dd><ul class="chips"><li><span lang="pl">Python (podstawy: pandas, Streamlit)</span><span lang="en">Python (basics: pandas, Streamlit)</span></li><li>JavaScript</li><li><span lang="pl">Git i GitHub</span><span lang="en">Git and GitHub</span></li><li><span lang="pl">Claude Code (programowanie z AI)</span><span lang="en">Claude Code (AI-assisted development)</span></li><li class="more">Netlify</li><li class="more">HTML</li><li class="more">CSS</li><li class="more">VS Code</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+4 więcej</span><span lang="en">+4 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
-          <dt><span lang="pl">Warsztaty, grafika i prezentacje</span><span lang="en">Workshops, design and presentations</span></dt>
+          <dt><span lang="pl">Warsztaty i grafika</span><span lang="en">Workshops and design</span></dt>
           <dd><ul class="chips"><li>Miro</li><li>MS Visio</li><li><span lang="pl">Canva (zaawansowany)</span><span lang="en">Canva (advanced)</span></li><li>Figma</li><li class="more">Lucidchart</li><li class="more">MS Forms</li><li class="more">Adobe Photoshop</li><li class="more">draw.io</li><li class="more">Google Forms</li><li class="more">Mentimeter</li><li class="more">Adobe Illustrator</li><li class="more">Adobe InDesign</li><li class="more">Prezi</li><li class="more">Infogram</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+10 więcej</span><span lang="en">+10 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
-          <dt><span lang="pl">Komunikacja, dokumenty i zgłoszenia</span><span lang="en">Communication, documents and service desk</span></dt>
-          <dd><ul class="chips"><li>MS Teams</li><li>Slack</li><li>ServiceNow</li><li class="more">DocuSign</li><li class="more">DocuWare</li><li class="more">Freshdesk</li><li class="more">Adobe Acrobat Pro</li><li class="more">Loom</li><li class="more">Zendesk</li><li class="more">Adobe Acrobat Sign</li><li class="more">e-Doręczenia</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+8 więcej</span><span lang="en">+8 more</span></button></li></ul></dd>
+          <dt><span lang="pl">Komunikacja i dokumenty</span><span lang="en">Communication and documents</span></dt>
+          <dd><ul class="chips"><li>MS Teams</li><li>Slack</li><li>ServiceNow</li><li>Freshdesk</li><li class="more">DocuSign</li><li class="more">DocuWare</li><li class="more">Loom</li><li class="more">Zendesk</li><li class="more">e-Doręczenia</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+5 więcej</span><span lang="en">+5 more</span></button></li></ul></dd>
         </div>
         <div class="tools-row">
-          <dt><span lang="pl">Strony, marketing i e&#8209;learning</span><span lang="en">Websites, marketing and e&#8209;learning</span></dt>
-          <dd><ul class="chips"><li>WordPress</li><li>Google Analytics 4</li><li>Moodle</li><li>Google Ads</li><li class="more">Webflow</li><li class="more">Meta Business Suite</li><li class="more">Google Search Console</li><li class="more">Brand24</li><li class="more">Senuto</li><li class="more">Google Classroom</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+6 więcej</span><span lang="en">+6 more</span></button></li></ul></dd>
-        </div>
-        <div class="tools-row">
-          <dt><span lang="pl">Rezerwacje i sprzedaż</span><span lang="en">Bookings and sales</span></dt>
-          <dd><ul class="chips"><li>Booking.com for Business</li><li class="more">Booksy</li><li class="more">Expedia</li><li class="more">Hotelgram</li><li class="more">Versum</li><li class="more">Allegro</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+5 więcej</span><span lang="en">+5 more</span></button></li></ul></dd>
+          <dt><span lang="pl">Marketing, sprzedaż i e&#8209;learning</span><span lang="en">Marketing, sales and e&#8209;learning</span></dt>
+          <dd><ul class="chips"><li>WordPress</li><li>Google Analytics 4</li><li>Moodle</li><li>Google Ads</li><li class="more">Webflow</li><li class="more">Meta Business Suite</li><li class="more">Google Search Console</li><li class="more">Brand24</li><li class="more">Senuto</li><li class="more">Google Classroom</li><li class="more">Booking.com for Business</li><li class="more">Booksy</li><li class="more">Allegro</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+9 więcej</span><span lang="en">+9 more</span></button></li></ul></dd>
         </div>
       </dl>
     </section>
