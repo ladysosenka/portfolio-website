@@ -50,7 +50,7 @@ portfolio-website/
 ## Design decisions
 
 - **Scandinavian, minimal, "hygge" style.** Warm linen background, espresso text, a cinnamon accent and soft sage icons. Thin lines instead of boxes.
-- **Recruiter-first order.** Who I am and my availability come first, then results in numbers, skills, experience and education, then contact.
+- **Recruiter-first order.** Who I am and my availability come first, then results in numbers, projects, skills, experience and education, then contact.
 - **Results with context.** Every number says what changed and where, for example *"+40% team efficiency thanks to an Excel tool I built for a team of 30 (Homfi)"*.
 - **Keywords from my CV.** Skill names match the phrases recruiters search for, such as SOP development, stakeholder management and Excel reporting.
 
