@@ -13,8 +13,8 @@
   Few boxes: structure comes from white space and thin lines.
 
   PAGE LOGIC (what a recruiter needs, in order)
-  Who she is → what roles she wants → results in numbers → experience
-  → skills and tools → education → how to contact her.
+  Who she is → what roles she wants → results in numbers → projects
+  → skills and tools → experience → education → how to contact her.
 
   HOW THE TWO LANGUAGES WORK
   Every piece of text is written twice: once with lang="pl", once with lang="en".
@@ -433,6 +433,7 @@
         <!-- The address is shown as text too, because some browsers block mailto: links -->
         <li><svg class="icon"><use href="#i-mail"></use></svg><a href="mailto:moniqasosnowsqa@gmail.com">moniqasosnowsqa@gmail.com</a></li>
         <li><svg class="icon"><use href="#i-linkedin"></use></svg><a href="https://www.linkedin.com/in/monisosnowska/">linkedin.com/in/monisosnowska</a></li>
+        <li><svg class="icon"><use href="#i-code"></use></svg><a href="https://github.com/ladysosenka">github.com/ladysosenka</a></li>
       </ul>
     </div>
 
@@ -450,8 +451,8 @@
     <header class="topbar">
     <nav class="menu" aria-label="Sections">
       <a href="#o-mnie"><svg class="icon"><use href="#i-user"></use></svg><span lang="pl">O mnie</span><span lang="en">About</span></a>
-      <a href="#umiejetnosci"><svg class="icon"><use href="#i-sparkle"></use></svg><span lang="pl">Umiejętności</span><span lang="en">Skills</span></a>
       <a href="#projekty"><svg class="icon"><use href="#i-chart"></use></svg><span lang="pl">Projekty</span><span lang="en">Projects</span></a>
+      <a href="#umiejetnosci"><svg class="icon"><use href="#i-sparkle"></use></svg><span lang="pl">Umiejętności</span><span lang="en">Skills</span></a>
       <a href="#doswiadczenie"><svg class="icon"><use href="#i-briefcase"></use></svg><span lang="pl">Doświadczenie</span><span lang="en">Experience</span></a>
       <a href="#wyksztalcenie"><svg class="icon"><use href="#i-cap"></use></svg><span lang="pl">Wykształcenie</span><span lang="en">Education</span></a>
       <a class="menu-contact" href="#kontakt"><span lang="pl">Kontakt</span><span lang="en">Contact</span></a>
@@ -490,14 +491,14 @@
           </div>
           <div class="stat">
             <svg class="icon"><use href="#i-home"></use></svg>
-            <strong>~3&nbsp;000 <small><span lang="pl">mieszkań</span><span lang="en">flats</span></small></strong>
+            <strong><span lang="pl">~3&nbsp;000</span><span lang="en">~3,000</span> <small><span lang="pl">mieszkań</span><span lang="en">flats</span></small></strong>
             <b><span lang="pl">Skala wdrożenia</span><span lang="en">Scale of roll-out</span></b>
             <span lang="pl">Mój plik do zarządzania 500+ mieszkaniami przejął cały dział · Homfi</span>
             <span lang="en">My file for managing 500+ flats was adopted by the whole department · Homfi</span>
           </div>
           <div class="stat">
             <svg class="icon"><use href="#i-clock"></use></svg>
-            <strong>3&nbsp;→&nbsp;1,5 <small><span lang="pl">mies.</span><span lang="en">months</span></small></strong>
+            <strong>3&nbsp;→&nbsp;<span lang="pl">1,5</span><span lang="en">1.5</span> <small><span lang="pl">mies.</span><span lang="en">months</span></small></strong>
             <b><span lang="pl">Krótszy onboarding</span><span lang="en">Faster onboarding</span></b>
             <span lang="pl">Czas wdrożenia nowych osób po moich szkoleniach · Homfi</span>
             <span lang="en">Ramp-up time for new hires after my training · Homfi</span>
@@ -513,7 +514,71 @@
       </div>
     </section>
 
-    <!-- ---------- 2. SKILLS + TOOLS ---------- -->
+    <!-- ---------- 2. PROJECTS ----------
+         One <article class="project"> per project: picture, text in PL and EN, tools, links.
+         To add a project, copy one <article> block and change its content. -->
+    <section id="projekty">
+      <h2><span lang="pl">Projekty</span><span lang="en">Projects</span></h2>
+
+      <div class="projects">
+        <article class="project">
+          <a href="https://github.com/ladysosenka/rentals-dashboard">
+            <img src="projects/rentals-dashboard.jpg" width="1120" height="777" loading="lazy"
+                 alt="Dashboard: KPI tiles and a heatmap of rides by weekday and hour">
+          </a>
+          <div class="project-body">
+            <h3><span lang="pl">Wynajem mikromobilności: analiza operacyjna</span><span lang="en">Micromobility Rentals: Operations Analysis</span></h3>
+            <p class="meta">Python · pandas · Plotly · Streamlit · 2026</p>
+            <p lang="pl">Zadanie analityczne z rekrutacji, które najpierw rozwiązałam w Excelu, a potem przebudowałam w Pythonie jako interaktywny dashboard po polsku i angielsku. Tydzień danych z wypożyczalni hulajnóg: popyt, przychód, wydajność zespołu terenowego i jakość danych.</p>
+            <p lang="en">A recruitment analytics task I first solved in Excel, then rebuilt in Python as an interactive dashboard in English and Polish. One week of e-scooter rental data: demand, revenue, field team productivity and data quality.</p>
+            <ul lang="pl">
+              <li>Wskazałam okno serwisowe 02:00–05:00 na wymianę baterii, gdy ruch prawie nie istnieje</li>
+              <li>Wykryłam lukę w danych i 4 pojazdy zarejestrowane dwukrotnie</li>
+              <li>Symulacja „co jeśli” dla cen, rabatów i wydajności zespołu</li>
+            </ul>
+            <ul lang="en">
+              <li>Identified a 02:00–05:00 service window for battery swaps, when demand is almost zero</li>
+              <li>Found a data capture gap and 4 vehicles registered twice</li>
+              <li>"What if" planner for prices, discounts and team productivity</li>
+            </ul>
+            <div class="actions">
+              <!-- Live demo on Streamlit Community Cloud. Two links: each opens the dashboard in the page's language -->
+              <a class="button primary" lang="pl" href="https://rentals-dashboard-v2bnqhnaytsjyehyjdrupz.streamlit.app/?lang=pl"><svg class="icon"><use href="#i-globe"></use></svg>Wypróbuj</a>
+              <a class="button primary" lang="en" href="https://rentals-dashboard-v2bnqhnaytsjyehyjdrupz.streamlit.app/?lang=en"><svg class="icon"><use href="#i-globe"></use></svg>Try it</a>
+              <a class="button secondary" href="https://github.com/ladysosenka/rentals-dashboard"><svg class="icon"><use href="#i-code"></use></svg><span lang="pl">Kod na GitHubie</span><span lang="en">Code on GitHub</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="project">
+          <a href="https://ladysosenka.github.io/listing-generator-for-vinted/">
+            <img src="projects/vinted-generator-beige.jpg" width="1120" height="700" loading="lazy"
+                 alt="Listing generator: a step-by-step form on the left and a live preview of the listing on the right">
+          </a>
+          <div class="project-body">
+            <h3><span lang="pl">Generator ogłoszeń na Vinted</span><span lang="en">Listing Generator for Vinted</span></h3>
+            <p class="meta">HTML · CSS · JavaScript · PWA · 2026</p>
+            <p lang="pl">Aplikacja, która w 4 krokach prowadzi przez napisanie rzetelnego ogłoszenia: tytuł, opis, wymiary i hashtagi, gotowe do skopiowania. Najpierw sprawdziłam, co mają wspólnego dobre ogłoszenia, a potem zamieniłam to w prosty formularz.</p>
+            <p lang="en">An app that guides you through writing a clear listing in 4 steps: title, description, measurements and hashtags, ready to copy. I first researched what good listings have in common, then turned it into a simple guided form.</p>
+            <ul lang="pl">
+              <li>Podgląd ogłoszenia na żywo, po polsku i angielsku, z poprawną odmianą polskich słów</li>
+              <li>Pola wymiarów zmieniają się z rodzajem rzeczy: rękawy dla bluz, nogawki dla spodni</li>
+              <li>Działa w przeglądarce i jako aplikacja na telefonie, także offline</li>
+            </ul>
+            <ul lang="en">
+              <li>Live preview in Polish and English, with correct Polish grammar</li>
+              <li>Measurement fields change with the item: sleeves for tops, legs for trousers</li>
+              <li>Works in the browser and as an installable phone app, even offline</li>
+            </ul>
+            <div class="actions">
+              <a class="button primary" href="https://ladysosenka.github.io/listing-generator-for-vinted/"><svg class="icon"><use href="#i-globe"></use></svg><span lang="pl">Wypróbuj</span><span lang="en">Try it</span></a>
+              <a class="button secondary" href="https://github.com/ladysosenka/listing-generator-for-vinted"><svg class="icon"><use href="#i-code"></use></svg><span lang="pl">Kod na GitHubie</span><span lang="en">Code on GitHub</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ---------- 2b. SKILLS + TOOLS ---------- -->
     <section id="umiejetnosci">
       <h2><span lang="pl">Umiejętności</span><span lang="en">Skills</span></h2>
 
@@ -627,70 +692,6 @@
           <dd><ul class="chips"><li>WordPress</li><li>Google Analytics 4</li><li>Moodle</li><li class="more">Google Ads</li><li class="more">Webflow</li><li class="more">Meta Business Suite</li><li class="more">Google Search Console</li><li class="more">Brand24</li><li class="more">Senuto</li><li class="more">Google Classroom</li><li class="more">Booking.com for Business</li><li class="more">Booksy</li><li class="more">Allegro</li><li class="more-toggle"><button type="button" aria-expanded="false"><span lang="pl">+10 więcej</span><span lang="en">+10 more</span></button></li></ul></dd>
         </div>
       </dl>
-    </section>
-
-    <!-- ---------- 2b. PROJECTS ----------
-         One <article class="project"> per project: picture, text in PL and EN, tools, links.
-         To add a project, copy one <article> block and change its content. -->
-    <section id="projekty">
-      <h2><span lang="pl">Projekty</span><span lang="en">Projects</span></h2>
-
-      <div class="projects">
-        <article class="project">
-          <a href="https://github.com/ladysosenka/rentals-dashboard">
-            <img src="projects/rentals-dashboard.jpg" width="1120" height="777" loading="lazy"
-                 alt="Dashboard: KPI tiles and a heatmap of rides by weekday and hour">
-          </a>
-          <div class="project-body">
-            <h3><span lang="pl">Wynajem mikromobilności: analiza operacyjna</span><span lang="en">Micromobility Rentals: Operations Analysis</span></h3>
-            <p class="meta">Python · pandas · Plotly · Streamlit · 2026</p>
-            <p lang="pl">Zadanie analityczne z rekrutacji, które najpierw rozwiązałam w Excelu, a potem przebudowałam w Pythonie jako interaktywny dashboard po polsku i angielsku. Tydzień danych z wypożyczalni hulajnóg: popyt, przychód, wydajność zespołu terenowego i jakość danych.</p>
-            <p lang="en">A recruitment analytics task I first solved in Excel, then rebuilt in Python as an interactive dashboard in English and Polish. One week of e-scooter rental data: demand, revenue, field team productivity and data quality.</p>
-            <ul lang="pl">
-              <li>Wskazałam okno serwisowe 02:00–05:00 na wymianę baterii, gdy ruch prawie nie istnieje</li>
-              <li>Wykryłam lukę w danych i 4 pojazdy zarejestrowane dwukrotnie</li>
-              <li>Symulacja „co jeśli” dla cen, rabatów i wydajności zespołu</li>
-            </ul>
-            <ul lang="en">
-              <li>Identified a 02:00–05:00 service window for battery swaps, when demand is almost zero</li>
-              <li>Found a data capture gap and 4 vehicles registered twice</li>
-              <li>"What if" planner for prices, discounts and team productivity</li>
-            </ul>
-            <div class="actions">
-              <!-- Live demo on Streamlit Community Cloud. Two links: each opens the dashboard in the page's language -->
-              <a class="button primary" lang="pl" href="https://rentals-dashboard-v2bnqhnaytsjyehyjdrupz.streamlit.app/?lang=pl"><svg class="icon"><use href="#i-globe"></use></svg>Wypróbuj</a>
-              <a class="button primary" lang="en" href="https://rentals-dashboard-v2bnqhnaytsjyehyjdrupz.streamlit.app/?lang=en"><svg class="icon"><use href="#i-globe"></use></svg>Try it</a>
-              <a class="button secondary" href="https://github.com/ladysosenka/rentals-dashboard"><svg class="icon"><use href="#i-code"></use></svg><span lang="pl">Kod na GitHubie</span><span lang="en">Code on GitHub</span></a>
-            </div>
-          </div>
-        </article>
-        <article class="project">
-          <a href="https://ladysosenka.github.io/listing-generator-for-vinted/">
-            <img src="projects/vinted-generator-beige.jpg" width="1120" height="700" loading="lazy"
-                 alt="Listing generator: a step-by-step form on the left and a live preview of the listing on the right">
-          </a>
-          <div class="project-body">
-            <h3><span lang="pl">Generator ogłoszeń na Vinted</span><span lang="en">Listing Generator for Vinted</span></h3>
-            <p class="meta">HTML · CSS · JavaScript · PWA · 2026</p>
-            <p lang="pl">Aplikacja, która w 4 krokach prowadzi przez napisanie rzetelnego ogłoszenia: tytuł, opis, wymiary i hashtagi, gotowe do skopiowania. Najpierw sprawdziłam, co mają wspólnego dobre ogłoszenia, a potem zamieniłam to w prosty formularz.</p>
-            <p lang="en">An app that guides you through writing a clear listing in 4 steps: title, description, measurements and hashtags, ready to copy. I first researched what good listings have in common, then turned it into a simple guided form.</p>
-            <ul lang="pl">
-              <li>Podgląd ogłoszenia na żywo, po polsku i angielsku, z poprawną odmianą polskich słów</li>
-              <li>Pola wymiarów zmieniają się z rodzajem rzeczy: rękawy dla bluz, nogawki dla spodni</li>
-              <li>Działa w przeglądarce i jako aplikacja na telefonie, także offline</li>
-            </ul>
-            <ul lang="en">
-              <li>Live preview in Polish and English, with correct Polish grammar</li>
-              <li>Measurement fields change with the item: sleeves for tops, legs for trousers</li>
-              <li>Works in the browser and as an installable phone app, even offline</li>
-            </ul>
-            <div class="actions">
-              <a class="button primary" href="https://ladysosenka.github.io/listing-generator-for-vinted/"><svg class="icon"><use href="#i-globe"></use></svg><span lang="pl">Wypróbuj</span><span lang="en">Try it</span></a>
-              <a class="button secondary" href="https://github.com/ladysosenka/listing-generator-for-vinted"><svg class="icon"><use href="#i-code"></use></svg><span lang="pl">Kod na GitHubie</span><span lang="en">Code on GitHub</span></a>
-            </div>
-          </div>
-        </article>
-      </div>
     </section>
 
     <!-- ---------- 3. EXPERIENCE ---------- -->
@@ -915,6 +916,7 @@
     <div class="actions">
       <a class="button primary" href="mailto:moniqasosnowsqa@gmail.com"><svg class="icon"><use href="#i-mail"></use></svg><span lang="pl">Napisz e-mail</span><span lang="en">Send an email</span></a>
       <a class="button secondary" href="https://www.linkedin.com/in/monisosnowska/"><svg class="icon"><use href="#i-linkedin"></use></svg>LinkedIn</a>
+      <a class="button secondary" href="https://github.com/ladysosenka"><svg class="icon"><use href="#i-code"></use></svg>GitHub</a>
     </div>
     <!-- The address is shown as text too, because some browsers block mailto: links -->
     <p class="email-text">moniqasosnowsqa@gmail.com</p>
