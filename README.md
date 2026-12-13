@@ -73,3 +73,15 @@ This is my first coding project. Building it, I learned:
 ---
 
 © Monika Sosnowska. The code is free to look at and learn from. The text and photo are personal: please don't reuse them.
+
+
+## Po polsku
+
+Moje portfolio prezentuje doświadczenie w **koordynacji operacji i projektów**, wyniki pracy oraz przykłady narzędzi, które tworzę do rozwiązywania praktycznych problemów.
+
+[Otwórz portfolio po polsku](https://ladysosenka.github.io/portfolio-website/?lang=pl) · [English version](https://ladysosenka.github.io/portfolio-website/?lang=en)
+
+- Wybrane projekty: **Scooter Operations Dashboard** oraz **Vinted Listing Assistant**.
+- Jedna strona w HTML, CSS i JavaScript, bez frameworków i etapu budowania.
+- Dwa języki, układ mobilny, wersja do druku i podgląd linku przy udostępnianiu.
+- Aby uruchomić lokalnie, otwórz `index.html` w przeglądarce.
